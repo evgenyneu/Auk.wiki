@@ -5,3 +5,24 @@
 * **placeholderImage**: Image to be displayed while the remote image is being downloaded.
 * **remoteImageAnimationIntervalSeconds**: Duration of the animation that is used to show remote images. Default: `0.3`.
 * **showsHorizontalScrollIndicator**: Determines if horizontal scrolling indicator is visible. Default: `false`.
+
+## Page control settings
+
+Use `settings.pageControl` to configure the page control element.
+
+Example:
+
+```Swift
+scrollView.auk.settings.pageControl.cornerRadius = 5
+```
+
+List of available page control styles:
+
+* **backgroundColor**: Background color of the page control container view. Default: `#808080` at 40% alpha.
+* **cornerRadius**: Corner radius of page control container view. Default: `13`.
+* **currentPageIndicatorTintColor**: Color of the dot representing for the current page. Default: `nil`.
+* **innerPadding**: Padding between page indicator and its container. Default: `CGSize(width: 10, height: -5)`.
+* **marginToScrollViewBottom**: Distance between the bottom of the page control view and the bottom of the scroll view. Default: `8`.
+* **pageIndicatorTintColor**: Color of the page indicator dot. Default: `nil`.
+* **visible**: When true the page control is visible on screen. Default: `true`.
+
