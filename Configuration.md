@@ -1,4 +1,15 @@
 
+## 
+
+One can configure the scroll view by using its `auk.settings` property.
+
+```Swift
+// Make the images fill entire page
+scrollView.auk.settings.contentMode = UIViewContentMode.ScaleAspectFill
+```
+
+List of available scroll view styles:
+
 * **contentMode**:  Determines the stretching and scaling of the image when its proportion are not the same as its  container. Default: `.ScaleAspectFit`.
 * **errorImage**: Image to be displayed when remote image download fails.
 * **pagingEnabled**: Enable paging for the scroll view. When true the view automatically scrolls to show the whole image. Default: `true`.
@@ -9,8 +20,6 @@
 ## Page control settings
 
 Use `settings.pageControl` to configure the page control element.
-
-Example:
 
 ```Swift
 scrollView.auk.settings.pageControl.cornerRadius = 5
@@ -25,4 +34,3 @@ List of available page control styles:
 * **marginToScrollViewBottom**: Distance between the bottom of the page control view and the bottom of the scroll view. Default: `8`.
 * **pageIndicatorTintColor**: Color of the page indicator dot. Default: `nil`.
 * **visible**: When true the page control is visible on screen. Default: `true`.
-
