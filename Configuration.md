@@ -1,5 +1,6 @@
+<img src='https://raw.githubusercontent.com/evgenyneu/Auk/master/Graphics/Drawings/Pinguinus.jpg' width='400' alt='The Great Auks at Home, oil on canvas by John Gerrard Keulemans'>
 
-## 
+*The Great Auks at Home, oil on canvas by John Gerrard Keulemans. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pinguinus.jpg).*
 
 One can configure the scroll view by using its `auk.settings` property.
 
