@@ -2,7 +2,7 @@
 
 *The Great Auks at Home, oil on canvas by John Gerrard Keulemans. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pinguinus.jpg).*
 
-## Configuring the scroll image view
+## Configuring the image scroll view
 
 One can configure the scroll view by using its `auk.settings` property.
 
