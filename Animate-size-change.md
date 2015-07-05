@@ -17,7 +17,7 @@ override func viewWillTransitionToSize(size: CGSize,
 }
 ```
 
-### iOS 7 and older
+### iOS 7
 
 ```Swift
 override func willRotateToInterfaceOrientation(toInterfaceOrientation: UIInterfaceOrientation,
