@@ -4,7 +4,7 @@
 
 ## Configuring the image scroll view
 
-One can configure the scroll view by using its `auk.settings` property.
+One can configure the scroll view by using its `auk.settings` property before showing the images.
 
 ```Swift
 // Make the images fill entire page
@@ -22,7 +22,7 @@ List of available scroll view styles:
 
 ## Page control settings
 
-Use `settings.pageControl` to configure the page control element.
+Use `settings.pageControl` to configure the page control element before showing the images.
 
 ```Swift
 scrollView.auk.settings.pageControl.cornerRadius = 5
