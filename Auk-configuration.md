@@ -32,7 +32,7 @@ List of available page control styles:
 
 * **backgroundColor**: Background color of the page control container view. Default: `#808080` at 40% alpha.
 * **cornerRadius**: Corner radius of page control container view. Default: `13`.
-* **currentPageIndicatorTintColor**: Color of the dot representing for the current page. Default: `nil`.
+* **currentPageIndicatorTintColor**: Color of the current page dot. Default: `nil`.
 * **innerPadding**: Padding between page indicator and its container. Default: `CGSize(width: 10, height: -5)`.
 * **marginToScrollViewBottom**: Distance between the bottom of the page control view and the bottom of the scroll view. Default: `8`.
 * **pageIndicatorTintColor**: Color of the page indicator dot. Default: `nil`.
