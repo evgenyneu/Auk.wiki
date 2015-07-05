@@ -25,13 +25,16 @@ override func willRotateToInterfaceOrientation(toInterfaceOrientation: UIInterfa
 
   super.willRotateToInterfaceOrientation(toInterfaceOrientation, duration: duration)
 
-  // Assuming scroll view occupies 100% of the screen width
   var screenWidth = UIScreen.mainScreen().bounds.height
   if UIInterfaceOrientationIsPortrait(toInterfaceOrientation) {
     screenWidth = UIScreen.mainScreen().bounds.width
   }
 
   let pageIndex = scrollView.auk.currentPageIndex
-  scrollView.auk.scrollTo(pageIndex, pageWidth: screenWidth, animated: false)
+
+  let time = dispatch_time(DISPATCH_TIME_NOW, Int64(0.01 * Double(NSEC_PER_SEC)))
+  dispatch_after(time, dispatch_get_main_queue()) {
+    self.scrollView.auk.scrollTo(pageIndex, pageWidth: screenWidth, animated: false)
+  }
 }
 ```
