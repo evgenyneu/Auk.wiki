@@ -5,7 +5,7 @@ Auk is written in Swift 2.0. Here is how to setup the previous version that is c
 Simply add two files to your project:
 
 1. Moa image downloader [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/1.0.50/Distrib/MoaDistrib.swift).
-2. Auk image slideshow [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/master/Distrib/AukDistrib.swift).
+2. Auk image slideshow [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/1.0.9/Distrib/AukDistrib.swift).
 
 **Setup with Carthage (iOS 8+)**
 
