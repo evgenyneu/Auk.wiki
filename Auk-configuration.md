@@ -17,7 +17,7 @@ List of available scroll view styles:
 * **errorImage**: Image to be displayed when remote image download fails.
 * **pagingEnabled**: Enable paging for the scroll view. When true the view automatically scrolls to show the whole image. Default: `true`.
 * **placeholderImage**: Image to be displayed while the remote image is being downloaded.
-* **remoteImageAnimationIntervalSeconds**: Duration of the animation that is used to show remote images. Default: `0.3`.
+* **remoteImageAnimationIntervalSeconds**: Duration of the animation that is used to show remote images. Default: `0.5`.
 * **showsHorizontalScrollIndicator**: Determines if horizontal scrolling indicator is visible. Default: `false`.
 
 ## Page control settings
