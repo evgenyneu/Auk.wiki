@@ -2,8 +2,10 @@ The following are the older versions of Auk library for previous iterations of S
 
 ## Swift 2.0
 
-* [AukDistrib](https://github.com/evgenyneu/Auk/blob/2.0.19/Distrib/AukDistrib.swift).
-* Version `2.0` for Carthage and CocoaPods.
+* For manual setup, include:
+  * Image downloader: [MoaDistrib](https://github.com/evgenyneu/moa/blob/2.1.7/Distrib/MoaDistrib.swift).
+  * Slideshow: [AukDistrib](https://github.com/evgenyneu/Auk/blob/2.0.19/Distrib/AukDistrib.swift).
+* For Carthage/CocoaPods setup specify version `2.0` of the library.
 
 ## Swift 1.2
 
