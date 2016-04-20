@@ -1,4 +1,4 @@
-Sometimes it is needed to run some code when user changes the page in the scroll view. For example, one may want to update a label with the name of the author for the currently displayed picture.
+Sometimes it is needed to run some code when user changes pages in the scroll view. For example, one may want to update a label with the name of the author for the currently displayed picture.
 
 It can be done by implementing a standard scroll view delegate with the scrollViewDidScroll method:
 
