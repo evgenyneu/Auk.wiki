@@ -8,7 +8,7 @@ It can be done by implementing a standard scroll view delegate with the scrollVi
 class ViewController: UIViewController, UIScrollViewDelegate {
 ```
 
-2) Secondly, assign the view controller to the delegate property of the scroll view. Make sure to assign the delegate before accessing scrollView.auk property.
+2) Secondly, assign the view controller to the delegate property of the scroll view. Make sure to assign the delegate **before** accessing scrollView.auk property.
 
 ```Swift
 override func viewDidLoad() {
