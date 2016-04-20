@@ -1,6 +1,6 @@
 Sometimes it is needed to run some code when user changes pages in the scroll view. For example, one may want to update a label with the name of the author for the currently displayed picture.
 
-It can be done by implementing a standard standard scroll view delegate with the scrollViewDidScroll method:
+It can be done by implementing a standard scroll view delegate with the scrollViewDidScroll method:
 
 1) Firstly, subclass your view controller from UIScrollViewDelegate:
 
