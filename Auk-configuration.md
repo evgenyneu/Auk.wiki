@@ -17,7 +17,7 @@ List of available scroll view styles:
 * **errorImage**: Image to be displayed when remote image download fails.
 * **pagingEnabled**: Enable paging for the scroll view. When true the view automatically scrolls to show the whole image. Default: `true`.
 * **placeholderImage**: Image to be displayed while the remote image is being downloaded.
-* **preloadRemoteImagesAround**: The number of remote images to preload around the current page. For example, if preloadRemoteImagesAround = 2 and we are viewing the first page it will preload images on the second and third pages. If we are viewing 5th page then it will preload images on pages 3, 4, 6 and 7 (unless they are already loaded). The default value is 0, i.e. it only loads the image for the currently visible pages.
+* **preloadRemoteImagesAround**: The number of remote images to preload around the current page. For example, if `preloadRemoteImagesAround = 2` and we are viewing the first page it will preload images on the second and third pages. If we are viewing 5th page then it will preload images on pages 3, 4, 6 and 7 (unless they are already loaded). The default value is `0`, i.e. it only loads the image for the currently visible pages.
 * **remoteImageAnimationIntervalSeconds**: Duration of the animation that is used to show remote images. Default: `0.5`.
 * **showsHorizontalScrollIndicator**: Determines if horizontal scrolling indicator is visible. Default: `false`.
 
