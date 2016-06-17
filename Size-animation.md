@@ -1,4 +1,4 @@
-Auk uses Auto Layout to position the scroll view content. Here is how to animate the scroll view during orientation change.
+Auk uses Auto Layout to position the scroll view content. The following view controller code animates the scroll view during device orientation change.
 
 ### iOS 8+
 
