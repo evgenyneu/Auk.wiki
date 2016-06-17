@@ -21,7 +21,7 @@ override func viewDidLoad() {
 3) Finally, implement scrollViewDidScroll method in your view controller. In this method you can update your UI based on the current page index.
 
 ```Swift
-func scrollViewDidScroll(scrollView: UIScrollView) {
+func scrollViewDidScroll(_ scrollView: UIScrollView) {
    label.text = String(scrollView.auk.currentPageIndex)
 }
 ```
