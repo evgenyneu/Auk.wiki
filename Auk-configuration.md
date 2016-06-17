@@ -8,12 +8,12 @@ One can configure the scroll view by using its `auk.settings` property before sh
 
 ```Swift
 // Make the images fill entire page
-scrollView.auk.settings.contentMode = UIViewContentMode.ScaleAspectFill
+scrollView.auk.settings.contentMode = .scaleAspectFill
 ```
 
 List of available scroll view styles:
 
-* **contentMode**:  Determines the stretching and scaling of the image when its proportion are not the same as its  container. Default: `.ScaleAspectFit`.
+* **contentMode**:  Determines the stretching and scaling of the image when its proportion are not the same as its  container. Default: `.scaleAspectFit`.
 * **errorImage**: Image to be displayed when remote image download fails.
 * **pagingEnabled**: Enable paging for the scroll view. When true the view automatically scrolls to show the whole image. Default: `true`.
 * **placeholderImage**: Image to be displayed while the remote image is being downloaded.
