@@ -4,18 +4,18 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 2.1.5
 
-*Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/3.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/2.1.5/Distrib/AukDistrib.swift).
-*Carthage*: `github "evgenyneu/Auk" ~> 2.1`
-*CocoaPods*: `pod 'Auk', '~> 2.1'`
+* *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/3.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/2.1.5/Distrib/AukDistrib.swift).
+* *Carthage*: `github "evgenyneu/Auk" ~> 2.1`
+* *CocoaPods*: `pod 'Auk', '~> 2.1'`
 
 
 ## Swift 2.0
 
 *Library version / git tag:* 2.0.19
 
-*Files:* [MoaDistrib](https://github.com/evgenyneu/moa/blob/2.1.7/Distrib/MoaDistrib.swift), [AukDistrib](https://github.com/evgenyneu/Auk/blob/2.0.19/Distrib/AukDistrib.swift).
-*Carthage*: `github "evgenyneu/Auk" ~> 2.0.19`
-*CocoaPods*: `pod 'Auk', '~> 2.0.19'`
+* *Files:* [MoaDistrib](https://github.com/evgenyneu/moa/blob/2.1.7/Distrib/MoaDistrib.swift), [AukDistrib](https://github.com/evgenyneu/Auk/blob/2.0.19/Distrib/AukDistrib.swift).
+* *Carthage*: `github "evgenyneu/Auk" ~> 2.0.19`
+* *CocoaPods*: `pod 'Auk', '~> 2.0.19'`
 
 ## Swift 1.2
 
