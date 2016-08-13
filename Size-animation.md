@@ -4,15 +4,14 @@ Auk uses Auto Layout to position the scroll view content. The following view con
 
 ```Swift
 override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
-   
   super.viewWillTransition(to: size, with: coordinator)
-    
+
   guard let pageIndex = scrollView.auk.currentPageIndex else { return }
   let newScrollViewWidth = size.width // Assuming scroll view occupies 100% of the screen width
-    
+
   coordinator.animate(alongsideTransition: { [weak self] _ in
-    self?.scrollView.auk.scrollTo(pageIndex, pageWidth: newScrollViewWidth, animated: false)
-  }, completion: nil)
+    self?.scrollView.auk.scrollToPage(atIndex: pageIndex, pageWidth: newScrollViewWidth, animated: false)
+    }, completion: nil)
 }
 ```
 
