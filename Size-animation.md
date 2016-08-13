@@ -19,17 +19,17 @@ override func viewWillTransition(to size: CGSize, with coordinator: UIViewContro
 
 ```Swift
 override func willRotate(to toInterfaceOrientation: UIInterfaceOrientation,
-                                                 duration: TimeInterval) {
-    
+                         duration: TimeInterval) {
+
   super.willRotate(to: toInterfaceOrientation, duration: duration)
-    
-  var screenWidth = UIScreen.main().bounds.height
+
+  var screenWidth = UIScreen.main.bounds.height
   if UIInterfaceOrientationIsPortrait(toInterfaceOrientation) {
-    screenWidth = UIScreen.main().bounds.width
+    screenWidth = UIScreen.main.bounds.width
   }
-    
+
   guard let pageIndex = scrollView.auk.currentPageIndex else { return }
-  scrollView.auk.scrollTo(pageIndex, pageWidth: screenWidth, animated: false)
+  scrollView.auk.scrollToPage(atIndex: pageIndex, pageWidth: screenWidth, animated: false)
 }
 ```
 
