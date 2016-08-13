@@ -4,6 +4,14 @@ Use the following setup instructions for the previous versions of the library if
 
 #### Xcode 8 beta 1
 
+*Library version / git tag:* 4.0.0
+
+* *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/5.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/4.0.0/Distrib/AukDistrib.swift).
+* *Carthage*: `github "evgenyneu/Auk" ~> 4.0`
+* *CocoaPods*: `pod 'Auk', '~> 4.0'`
+
+#### Xcode 8 beta 1
+
 *Library version / git tag:* 3.0.0
 
 * *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/4.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/3.0.0/Distrib/AukDistrib.swift).
