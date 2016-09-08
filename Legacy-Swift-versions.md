@@ -7,12 +7,12 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 6.0.0
 
-* *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/7.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/6.0.0/Distrib/AukDistrib.swift).
+* *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/8.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/6.0.0/Distrib/AukDistrib.swift).
 * *Carthage*: `github "evgenyneu/Auk" ~> 6.0`
 * *CocoaPods*:
 
 ```
-pod 'moa', git: 'https://github.com/evgenyneu/moa.git', tag: '7.0.0'
+pod 'moa', git: 'https://github.com/evgenyneu/moa.git', tag: '8.0.0'
 pod 'Auk', git: 'https://github.com/evgenyneu/Auk.git', tag: '6.0.0'
 ```
 
