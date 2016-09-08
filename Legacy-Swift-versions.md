@@ -2,6 +2,20 @@ Use the following setup instructions for the previous versions of the library if
 
 ## Swift 3.0 Xcode 8 beta
 
+
+#### Xcode 8 beta 6
+
+*Library version / git tag:* 6.0.0
+
+* *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/7.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/6.0.0/Distrib/AukDistrib.swift).
+* *Carthage*: `github "evgenyneu/Auk" ~> 6.0`
+* *CocoaPods*:
+
+```
+pod 'moa', git: 'https://github.com/evgenyneu/moa.git', tag: '7.0.0'
+pod 'Auk', git: 'https://github.com/evgenyneu/Auk.git', tag: '6.0.0'
+```
+
 #### Xcode 8 beta 4,5
 
 *Library version / git tag:* 5.0.0
