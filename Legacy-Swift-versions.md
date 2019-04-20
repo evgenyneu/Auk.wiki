@@ -1,5 +1,18 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+## Swift 4.2 Xcode 10
+
+*Library version / git tag:* 9.0.0
+
+* *Files:* [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/10.0.0/Distrib/MoaDistrib.swift), [AukDistrib.swift](https://github.com/evgenyneu/Auk/blob/9.0.0/Distrib/AukDistrib.swift).
+* *Carthage*: `github "evgenyneu/Auk" ~> 9.0`
+* *CocoaPods*:
+
+```
+pod 'moa', '~> 10.0'
+pod 'Auk', '~> 9.0'
+```
+
 
 ## Swift 4.0 Xcode 9
 
